@@ -1,6 +1,6 @@
 # Airbnb Investment & Pricing Analysis
 
-## 📊 Project Overview
+##  Project Overview
 
 This Tableau dashboard analyzes Airbnb pricing trends, geographic distribution, and rental patterns to support investment decision-making.
 
@@ -8,7 +8,7 @@ The goal of this project is to identify regions and property characteristics tha
 
 ---
 
-## 🛠 Tools Used
+##  Tools Used
 
 - Tableau
 - Data Visualization
@@ -16,7 +16,7 @@ The goal of this project is to identify regions and property characteristics tha
 
 ---
 
-## 📈 Dashboard Analysis
+##  Dashboard Analysis
 
 The dashboard includes:
 
@@ -27,7 +27,7 @@ The dashboard includes:
 
 ---
 
-## 💡 Business Insights
+##  Business Insights
 
 - Larger properties tend to generate higher average pricing.
 - Some zip codes show significantly stronger pricing potential.
@@ -36,4 +36,4 @@ The dashboard includes:
 
 ---
 
-## 📸 Dashboard Preview
+
